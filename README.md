@@ -64,3 +64,6 @@ OpenAI API / ChatGroq
 SQLite
 
 GitHub
+
+# 7. SDAIA Academy
+This project is part of the Applied Natural Language Processing program at SDAIA Academy
